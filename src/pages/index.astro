@@ -1,0 +1,39 @@
+---
+import "../styles/global.css";
+
+// 🎥 Video original (funcional y compatible)
+const videoSrc = "https://www.w3schools.com/html/mov_bbb.mp4";
+---
+
+<section class="flex flex-col items-center justify-center p-6 bg-gray-100 min-h-screen">
+  <!-- Título -->
+  <h1 class="text-2xl md:text-3xl font-bold text-teal-600 text-center mb-4">
+    Watch your future home come to life
+  </h1>
+
+  <!-- Subtítulo -->
+  <p class="text-center text-gray-700 mb-6 max-w-xl">
+    See how your next investment is taking shape. Click play and witness the progress of this exclusive development.
+  </p>
+
+  <!-- Video -->
+  <div class="w-full max-w-2xl">
+    <video
+      class="w-full h-auto md:h-[420px] rounded-xl shadow-lg"
+      controls
+    >
+      <source src={videoSrc} type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 768px) {
+    video {
+      aspect-ratio: 9/16;
+      width: 100%;
+      height: auto;
+    }
+  }
+</style>
